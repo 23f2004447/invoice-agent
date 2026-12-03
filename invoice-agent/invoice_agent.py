@@ -24,7 +24,7 @@ from fastapi.responses import JSONResponse
 from starlette.concurrency import run_in_threadpool
 
 # ----------------------------------------------------------------- config
-TOKENS = {t.strip() for t in os.environ.get("AGENT_TOKENS", "88a3_gtw-ahYs0WVb6lrYwyhulhhAwM0isWLD1SrLRs").split(",") if t.strip()}
+TOKENS = {t.strip() for t in os.environ.get("AGENT_TOKENS", " ").split(",") if t.strip()}
 BASE_URL = os.environ.get("BASE_URL", "https://educated-final-designs-socks.trycloudflare.com/a2a/")
 BASE_PATH = urlparse(BASE_URL).path.rstrip("/")
 LLM_URL = os.environ.get("LLM_URL", "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions")
