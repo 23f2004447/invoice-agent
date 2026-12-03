@@ -28,7 +28,7 @@ TOKENS = {t.strip() for t in os.environ.get("AGENT_TOKENS", "88a3_gtw-ahYs0WVb6l
 BASE_URL = os.environ.get("BASE_URL", "https://educated-final-designs-socks.trycloudflare.com/a2a/")
 BASE_PATH = urlparse(BASE_URL).path.rstrip("/")
 LLM_URL = os.environ.get("LLM_URL", "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions")
-LLM_KEY = os.environ.get("LLM_KEY", "AQ.Ab8RN6I5R3eoALVQNAhEXG6Kw0pOQMLZyPNyG8fQg2heesHJuA")
+LLM_KEY = os.environ.get("LLM_KEY", " ")
 LLM_MODEL = os.environ.get("LLM_MODEL", "gemini-3.8-flash")
 DB_PATH = os.environ.get("DB_PATH", "agent.db")
 
